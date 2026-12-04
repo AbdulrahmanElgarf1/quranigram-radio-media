@@ -1,5 +1,5 @@
 {
-  "version": 10,
+  "version": 11,
   "epochMs": 1796083200000,
   "tracks": [
     {
@@ -49,6 +49,12 @@
       "name": "سورة الفرقان — القارئ محمد سمير",
       "file": "025-al-furqan-samir.mp3",
       "durationSec": 1249.365
+    },
+    {
+      "surah": 51,
+      "name": "سورة الذاريات — القارئ محمد سمير",
+      "file": "051-adh-dhariyat-samir.mp3",
+      "durationSec": 502.015
     }
   ]
 }
