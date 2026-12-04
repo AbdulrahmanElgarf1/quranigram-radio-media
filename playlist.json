@@ -1,5 +1,5 @@
 {
-  "version": 21,
+  "version": 22,
   "epochMs": 1796083200000,
   "tracks": [
     {
@@ -109,6 +109,12 @@
       "name": "سورة المعارج — القارئ محمد سمير",
       "file": "070-al-maarij-samir.mp3",
       "durationSec": 366.666
+    },
+    {
+      "surah": 71,
+      "name": "سورة نوح — القارئ محمد سمير",
+      "file": "071-nuh-samir.mp3",
+      "durationSec": 345.641
     }
   ]
 }
