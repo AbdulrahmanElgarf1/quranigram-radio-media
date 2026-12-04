@@ -1,5 +1,5 @@
 {
-  "version": 11,
+  "version": 12,
   "epochMs": 1796083200000,
   "tracks": [
     {
@@ -55,6 +55,12 @@
       "name": "سورة الذاريات — القارئ محمد سمير",
       "file": "051-adh-dhariyat-samir.mp3",
       "durationSec": 502.015
+    },
+    {
+      "surah": 52,
+      "name": "سورة الطور — القارئ محمد سمير",
+      "file": "052-at-tur-samir.mp3",
+      "durationSec": 504.683
     }
   ]
 }
