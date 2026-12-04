@@ -1,5 +1,5 @@
 {
-  "version": 23,
+  "version": 24,
   "epochMs": 1796083200000,
   "tracks": [
     {
@@ -121,6 +121,12 @@
       "name": "سورة الجن — القارئ محمد سمير",
       "file": "072-al-jinn-samir.mp3",
       "durationSec": 412.693
+    },
+    {
+      "surah": 73,
+      "name": "سورة المزمل — القارئ محمد سمير",
+      "file": "073-al-muzzammil-samir.mp3",
+      "durationSec": 299.909
     }
   ]
 }
