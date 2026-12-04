@@ -1,5 +1,5 @@
 {
-  "version": 7,
+  "version": 8,
   "epochMs": 1796083200000,
   "tracks": [
     {
@@ -21,12 +21,6 @@
       "durationSec": 687.144
     },
     {
-      "surah": 19,
-      "name": "سورة مريم — القارئ محمد سمير",
-      "file": "019-maryam-samir.mp3",
-      "durationSec": 519.454
-    },
-    {
       "surah": 50,
       "name": "سورة ق — القارئ محمد سمير",
       "file": "050-qaf-samir.mp3",
@@ -37,6 +31,12 @@
       "name": "سورة القمر — القارئ محمد سمير",
       "file": "054-al-qamar-samir.mp3",
       "durationSec": 74.654
+    },
+    {
+      "surah": 19,
+      "name": "سورة مريم — القارئ محمد سمير",
+      "file": "019-maryam-samir.mp3",
+      "durationSec": 1464.285
     }
   ]
 }
