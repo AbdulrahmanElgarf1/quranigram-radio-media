@@ -1,5 +1,5 @@
 {
-  "version": 28,
+  "version": 29,
   "epochMs": 1796083200000,
   "tracks": [
     {
@@ -151,6 +151,12 @@
       "name": "سورة المرسلات — القارئ محمد سمير",
       "file": "077-al-mursalat-samir.mp3",
       "durationSec": 363.925
+    },
+    {
+      "surah": 78,
+      "name": "جزء عمّ — القارئ محمد سمير",
+      "file": "078-juz-amma-samir.mp3",
+      "durationSec": 2814.12
     }
   ]
 }
