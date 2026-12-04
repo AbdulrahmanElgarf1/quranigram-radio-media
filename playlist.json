@@ -1,5 +1,5 @@
 {
-  "version": 18,
+  "version": 19,
   "epochMs": 1796083200000,
   "tracks": [
     {
@@ -91,6 +91,12 @@
       "name": "سورة التحريم — القارئ محمد سمير",
       "file": "066-at-tahrim-samir.mp3",
       "durationSec": 421.338
+    },
+    {
+      "surah": 68,
+      "name": "سورة القلم — القارئ محمد سمير",
+      "file": "068-al-qalam-samir.mp3",
+      "durationSec": 491.88
     }
   ]
 }
