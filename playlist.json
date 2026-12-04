@@ -1,5 +1,5 @@
 {
-  "version": 14,
+  "version": 15,
   "epochMs": 1796083200000,
   "tracks": [
     {
@@ -67,6 +67,12 @@
       "name": "سورة القمر — القارئ محمد سمير",
       "file": "054-al-qamar-samir.mp3",
       "durationSec": 507.947
+    },
+    {
+      "surah": 55,
+      "name": "سورة الرحمن — القارئ محمد سمير",
+      "file": "055-ar-rahman-samir.mp3",
+      "durationSec": 753.895
     }
   ]
 }
