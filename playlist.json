@@ -1,5 +1,5 @@
 {
-  "version": 9,
+  "version": 10,
   "epochMs": 1796083200000,
   "tracks": [
     {
@@ -43,6 +43,12 @@
       "name": "سورة الإسراء — القارئ محمد سمير",
       "file": "017-al-isra-samir.mp3",
       "durationSec": 2078.357
+    },
+    {
+      "surah": 25,
+      "name": "سورة الفرقان — القارئ محمد سمير",
+      "file": "025-al-furqan-samir.mp3",
+      "durationSec": 1249.365
     }
   ]
 }
