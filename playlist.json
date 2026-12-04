@@ -1,5 +1,5 @@
 {
-  "version": 8,
+  "version": 9,
   "epochMs": 1796083200000,
   "tracks": [
     {
@@ -37,6 +37,12 @@
       "name": "سورة مريم — القارئ محمد سمير",
       "file": "019-maryam-samir.mp3",
       "durationSec": 1464.285
+    },
+    {
+      "surah": 17,
+      "name": "سورة الإسراء — القارئ محمد سمير",
+      "file": "017-al-isra-samir.mp3",
+      "durationSec": 2078.357
     }
   ]
 }
