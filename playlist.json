@@ -1,5 +1,5 @@
 {
-  "version": 27,
+  "version": 28,
   "epochMs": 1796083200000,
   "tracks": [
     {
@@ -145,6 +145,12 @@
       "name": "سورة الإنسان — القارئ محمد سمير",
       "file": "076-al-insan-samir.mp3",
       "durationSec": 407.638
+    },
+    {
+      "surah": 77,
+      "name": "سورة المرسلات — القارئ محمد سمير",
+      "file": "077-al-mursalat-samir.mp3",
+      "durationSec": 363.925
     }
   ]
 }
