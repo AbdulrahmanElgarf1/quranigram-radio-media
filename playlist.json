@@ -1,5 +1,5 @@
 {
-  "version": 16,
+  "version": 17,
   "epochMs": 1796083200000,
   "tracks": [
     {
@@ -79,6 +79,12 @@
       "name": "سورة الواقعة — القارئ محمد سمير",
       "file": "056-al-waqiah-samir.mp3",
       "durationSec": 665.942
+    },
+    {
+      "surah": 61,
+      "name": "سورة الصف — القارئ محمد سمير",
+      "file": "061-as-saff-samir.mp3",
+      "durationSec": 357.291
     }
   ]
 }
