@@ -1,5 +1,5 @@
 {
-  "version": 24,
+  "version": 25,
   "epochMs": 1796083200000,
   "tracks": [
     {
@@ -127,6 +127,12 @@
       "name": "سورة المزمل — القارئ محمد سمير",
       "file": "073-al-muzzammil-samir.mp3",
       "durationSec": 299.909
+    },
+    {
+      "surah": 74,
+      "name": "سورة المدثر — القارئ محمد سمير",
+      "file": "074-al-muddaththir-samir.mp3",
+      "durationSec": 452.971
     }
   ]
 }
