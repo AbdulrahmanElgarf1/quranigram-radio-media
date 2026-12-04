@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "epochMs": 1796083200000,
   "tracks": [
     {
@@ -19,6 +19,12 @@
       "name": "سورة الدخان — القارئ محمد سمير",
       "file": "044-ad-dukhan-samir.mp3",
       "durationSec": 687.144
+    },
+    {
+      "surah": 19,
+      "name": "سورة مريم — القارئ محمد سمير",
+      "file": "019-maryam-samir.mp3",
+      "durationSec": 519.454
     }
   ]
 }
