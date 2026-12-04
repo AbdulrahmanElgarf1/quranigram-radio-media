@@ -1,5 +1,5 @@
 {
-  "version": 26,
+  "version": 27,
   "epochMs": 1796083200000,
   "tracks": [
     {
@@ -139,6 +139,12 @@
       "name": "سورة القيامة — القارئ محمد سمير",
       "file": "075-al-qiyamah-samir.mp3",
       "durationSec": 267.371
+    },
+    {
+      "surah": 76,
+      "name": "سورة الإنسان — القارئ محمد سمير",
+      "file": "076-al-insan-samir.mp3",
+      "durationSec": 407.638
     }
   ]
 }
