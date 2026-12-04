@@ -1,7 +1,18 @@
 {
-  "version": 1,
+  "version": 2,
   "epochMs": 1796083200000,
   "tracks": [
-    { "surah": 8, "name": "سورة الأنفال", "file": "008-al-anfal.mp3", "durationSec": 1834.527 }
+    {
+      "surah": 8,
+      "name": "سورة الأنفال",
+      "file": "008-al-anfal.mp3",
+      "durationSec": 1834.527
+    },
+    {
+      "surah": 67,
+      "name": "سورة الملك — القارئ محمد سمير",
+      "file": "067-al-mulk-samir.mp3",
+      "durationSec": 531.609
+    }
   ]
 }
