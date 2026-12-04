@@ -1,5 +1,5 @@
 {
-  "version": 12,
+  "version": 13,
   "epochMs": 1796083200000,
   "tracks": [
     {
@@ -61,6 +61,12 @@
       "name": "سورة الطور — القارئ محمد سمير",
       "file": "052-at-tur-samir.mp3",
       "durationSec": 504.683
+    },
+    {
+      "surah": 53,
+      "name": "سورة النجم — القارئ محمد سمير",
+      "file": "053-an-najm-samir.mp3",
+      "durationSec": 487.275
     }
   ]
 }
