@@ -1,5 +1,5 @@
 {
-  "version": 22,
+  "version": 23,
   "epochMs": 1796083200000,
   "tracks": [
     {
@@ -115,6 +115,12 @@
       "name": "سورة نوح — القارئ محمد سمير",
       "file": "071-nuh-samir.mp3",
       "durationSec": 345.641
+    },
+    {
+      "surah": 72,
+      "name": "سورة الجن — القارئ محمد سمير",
+      "file": "072-al-jinn-samir.mp3",
+      "durationSec": 412.693
     }
   ]
 }
