@@ -1,5 +1,5 @@
 {
-  "version": 20,
+  "version": 21,
   "epochMs": 1796083200000,
   "tracks": [
     {
@@ -103,6 +103,12 @@
       "name": "سورة الحاقة — القارئ محمد سمير",
       "file": "069-al-haqqah-samir.mp3",
       "durationSec": 451.222
+    },
+    {
+      "surah": 70,
+      "name": "سورة المعارج — القارئ محمد سمير",
+      "file": "070-al-maarij-samir.mp3",
+      "durationSec": 366.666
     }
   ]
 }
