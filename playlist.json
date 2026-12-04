@@ -1,5 +1,5 @@
 {
-  "version": 25,
+  "version": 26,
   "epochMs": 1796083200000,
   "tracks": [
     {
@@ -133,6 +133,12 @@
       "name": "سورة المدثر — القارئ محمد سمير",
       "file": "074-al-muddaththir-samir.mp3",
       "durationSec": 452.971
+    },
+    {
+      "surah": 75,
+      "name": "سورة القيامة — القارئ محمد سمير",
+      "file": "075-al-qiyamah-samir.mp3",
+      "durationSec": 267.371
     }
   ]
 }
