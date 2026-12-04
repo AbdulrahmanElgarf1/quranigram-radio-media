@@ -1,5 +1,5 @@
 {
-  "version": 17,
+  "version": 18,
   "epochMs": 1796083200000,
   "tracks": [
     {
@@ -85,6 +85,12 @@
       "name": "سورة الصف — القارئ محمد سمير",
       "file": "061-as-saff-samir.mp3",
       "durationSec": 357.291
+    },
+    {
+      "surah": 66,
+      "name": "سورة التحريم — القارئ محمد سمير",
+      "file": "066-at-tahrim-samir.mp3",
+      "durationSec": 421.338
     }
   ]
 }
