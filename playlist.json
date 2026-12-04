@@ -1,5 +1,5 @@
 {
-  "version": 19,
+  "version": 20,
   "epochMs": 1796083200000,
   "tracks": [
     {
@@ -97,6 +97,12 @@
       "name": "سورة القلم — القارئ محمد سمير",
       "file": "068-al-qalam-samir.mp3",
       "durationSec": 491.88
+    },
+    {
+      "surah": 69,
+      "name": "سورة الحاقة — القارئ محمد سمير",
+      "file": "069-al-haqqah-samir.mp3",
+      "durationSec": 451.222
     }
   ]
 }
