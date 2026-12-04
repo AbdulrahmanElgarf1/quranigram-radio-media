@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 7,
   "epochMs": 1796083200000,
   "tracks": [
     {
@@ -31,6 +31,12 @@
       "name": "سورة ق — القارئ محمد سمير",
       "file": "050-qaf-samir.mp3",
       "durationSec": 598.134
+    },
+    {
+      "surah": 54,
+      "name": "سورة القمر — القارئ محمد سمير",
+      "file": "054-al-qamar-samir.mp3",
+      "durationSec": 74.654
     }
   ]
 }
