@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "epochMs": 1796083200000,
   "tracks": [
     {
@@ -13,6 +13,12 @@
       "name": "سورة الملك — القارئ محمد سمير",
       "file": "067-al-mulk-samir.mp3",
       "durationSec": 471.59
+    },
+    {
+      "surah": 44,
+      "name": "سورة الدخان — القارئ محمد سمير",
+      "file": "044-ad-dukhan-samir.mp3",
+      "durationSec": 687.144
     }
   ]
 }
