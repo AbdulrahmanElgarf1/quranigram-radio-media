@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "epochMs": 1796083200000,
   "tracks": [
     {
@@ -25,6 +25,12 @@
       "name": "سورة مريم — القارئ محمد سمير",
       "file": "019-maryam-samir.mp3",
       "durationSec": 519.454
+    },
+    {
+      "surah": 50,
+      "name": "سورة ق — القارئ محمد سمير",
+      "file": "050-qaf-samir.mp3",
+      "durationSec": 598.134
     }
   ]
 }
