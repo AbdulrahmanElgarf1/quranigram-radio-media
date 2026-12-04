@@ -1,5 +1,5 @@
 {
-  "version": 15,
+  "version": 16,
   "epochMs": 1796083200000,
   "tracks": [
     {
@@ -73,6 +73,12 @@
       "name": "سورة الرحمن — القارئ محمد سمير",
       "file": "055-ar-rahman-samir.mp3",
       "durationSec": 753.895
+    },
+    {
+      "surah": 56,
+      "name": "سورة الواقعة — القارئ محمد سمير",
+      "file": "056-al-waqiah-samir.mp3",
+      "durationSec": 665.942
     }
   ]
 }
